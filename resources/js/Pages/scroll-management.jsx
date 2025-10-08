@@ -7,6 +7,7 @@ export const meta = {
     { url: '#scroll-resetting', name: 'Scroll resetting' },
     { url: '#scroll-preservation', name: 'Scroll preservation' },
     { url: '#scroll-regions', name: 'Scroll regions' },
+    { url: '#text-fragments', name: 'Text fragments' },
   ],
 }
 
@@ -190,6 +191,17 @@ export default function () {
           </div>
         `}
       />
+      <H2>Text fragments</H2>
+      <P>
+        <A href="https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment/Text_fragments">Text fragments</A>{' '}
+        allow you to link directly to specific text on a page using a special URL syntax like <Code>#:~:text=term</Code>
+        . However, the browser removes the fragment directive before any JavaScript runs, so text fragments only work if
+        the targeted text is present in the initial HTML response.
+      </P>
+      <P>
+        To use text fragments with your Inertia pages, enable <A href="/server-side-rendering">server-side rendering</A>
+        .
+      </P>
     </>
   )
 }
