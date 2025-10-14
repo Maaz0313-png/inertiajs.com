@@ -251,6 +251,91 @@ export default function () {
           },
         ]}
       />
+      <H3>Default values</H3>
+      <P>
+        You can set default values for form inputs using standard HTML attributes. Use{' '}
+        <React>
+          <Code>defaultValue</Code>
+        </React>
+        <Vue>
+          <Code>value</Code>
+        </Vue>
+        <Svelte>
+          <Code>value</Code>
+        </Svelte>{' '}
+        for text inputs and textareas, and{' '}
+        <React>
+          <Code>defaultChecked</Code>
+        </React>
+        <Vue>
+          <Code>checked</Code>
+        </Vue>
+        <Svelte>
+          <Code>checked</Code>
+        </Svelte>{' '}
+        for checkboxes and radios.
+      </P>
+      <TabbedCode
+        examples={[
+          {
+            name: 'Vue',
+            language: 'markup',
+            code: dedent`
+              <Form action="/users" method="post">
+                <input type="text" name="name" value="John Doe" />
+
+                <select name="country">
+                  <option value="us">United States</option>
+                  <option value="ca">Canada</option>
+                  <option value="uk" selected>United Kingdom</option>
+                </select>
+
+                <input type="checkbox" name="subscribe" value="yes" checked />
+
+                <button type="submit">Submit</button>
+              </Form>
+            `,
+          },
+          {
+            name: 'React',
+            language: 'jsx',
+            code: dedent`
+              <Form action="/users" method="post">
+                <input type="text" name="name" defaultValue="John Doe" />
+
+                <select name="country" defaultValue="uk">
+                  <option value="us">United States</option>
+                  <option value="ca">Canada</option>
+                  <option value="uk">United Kingdom</option>
+                </select>
+
+                <input type="checkbox" name="subscribe" value="yes" defaultChecked />
+
+                <button type="submit">Submit</button>
+              </Form>
+            `,
+          },
+          {
+            name: 'Svelte',
+            language: 'html',
+            code: dedent`
+              <Form action="/users" method="post">
+                <input type="text" name="name" value="John Doe" />
+
+                <select name="country" value="uk">
+                  <option value="us">United States</option>
+                  <option value="ca">Canada</option>
+                  <option value="uk">United Kingdom</option>
+                </select>
+
+                <input type="checkbox" name="subscribe" value="yes" checked />
+
+                <button type="submit">Submit</button>
+              </Form>
+            `,
+          },
+        ]}
+      />
       <H3>Checkbox inputs</H3>
       <P>
         When working with checkboxes, you may want to add an explicit <Code>value</Code> attribute such as{' '}
