@@ -525,8 +525,9 @@ export default function () {
         `}
       />
       <P>
-        You may use the <Code>inertia:check-ssr</Code> Artisan command to verify that the SSR server is running.{' '}
-        This can be helpful after deployment and works well as a Docker health check to ensure the server is responding as expected.
+        You may use the <Code>inertia:check-ssr</Code> Artisan command to verify that the SSR server is running. This
+        can be helpful after deployment and works well as a Docker health check to ensure the server is responding as
+        expected.
       </P>
       <CodeBlock
         language="bash"
@@ -535,13 +536,15 @@ export default function () {
         `}
       />
       <P>
-        By default, a check is performed to ensure the server-side bundle exists before dispatching a request to the SSR server.{' '}
-        In some cases, such as when your app runs on multiple servers or is containerized, the web server may not have access to the SSR bundle.{' '}
-        To disable this check, you may set the <Code>inertia.ssr.ensure_bundle_exists</Code> configuration value to <Code>false</Code>.
+        By default, a check is performed to ensure the server-side bundle exists before dispatching a request to the SSR
+        server. In some cases, such as when your app runs on multiple servers or is containerized, the web server may
+        not have access to the SSR bundle. To disable this check, you may set the{' '}
+        <Code>inertia.ssr.ensure_bundle_exists</Code> configuration value to <Code>false</Code>.
       </P>
       <H3>Laravel Cloud</H3>
       <P>
-        To run the SSR server on Laravel Cloud, you may use Cloud's <A href="https://cloud.laravel.com/docs/compute#inertia-ssr">native support for Inertia SSR</A>.
+        To run the SSR server on Laravel Cloud, you may use Cloud's{' '}
+        <A href="https://cloud.laravel.com/docs/compute#inertia-ssr">native support for Inertia SSR</A>.
       </P>
       <H3>Laravel Forge</H3>
       <P>

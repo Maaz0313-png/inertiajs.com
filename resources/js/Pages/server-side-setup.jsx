@@ -75,12 +75,13 @@ export default function () {
         ]}
       />
       <Notice>
-        For React applications, it's recommended to include the <Code>@viteReactRefresh</Code> directive before the <Code>@vite</Code> directive to enable Fast Refresh in development.
+        For React applications, it's recommended to include the <Code>@viteReactRefresh</Code> directive before the{' '}
+        <Code>@vite</Code> directive to enable Fast Refresh in development.
       </Notice>
       <P>
-        The <Code>@inertia</Code> directive renders a <Code>{'<div>'}</Code> element with an <Code>id</Code> of <Code>app</Code>.{' '}
-        This element serves as the mounting point for your JavaScript application. You may customize the <Code>id</Code> by passing a{' '}
-        different value to the directive.
+        The <Code>@inertia</Code> directive renders a <Code>{'<div>'}</Code> element with an <Code>id</Code> of{' '}
+        <Code>app</Code>. This element serves as the mounting point for your JavaScript application. You may customize
+        the <Code>id</Code> by passing a different value to the directive.
       </P>
       <CodeBlock
         language="markup"
@@ -92,11 +93,11 @@ export default function () {
                   @inertia('custom-app-id')
                 </body>
               </html>
-            `
-        }
+            `}
       />
       <P>
-        If you change the <Code>id</Code> of the root element, be sure to update it <A href="/client-side-setup#defining-a-root-element">client-side</A> as well.
+        If you change the <Code>id</Code> of the root element, be sure to update it{' '}
+        <A href="/client-side-setup#defining-a-root-element">client-side</A> as well.
       </P>
       <P>
         By default, Inertia's Laravel adapter will assume your root template is named <Code>app.blade.php</Code>. If you

@@ -79,8 +79,8 @@ export default function () {
         <A href="https://laravel.com/docs/starter-kits">starter kits</A>, Ziggy is already configured for you.
       </P>
       <P>
-        If you're using the Vue plugin included with Ziggy, you may use the <Code>route()</Code>{' '}
-        function directly in your templates.
+        If you're using the Vue plugin included with Ziggy, you may use the <Code>route()</Code> function directly in
+        your templates.
       </P>
       <CodeBlock
         language="html"
@@ -89,8 +89,9 @@ export default function () {
         `}
       />
       <P>
-        When <A href="/server-side-rendering">server-side rendering</A> is enabled, you may pass an options object to the Ziggy{' '}
-        plugin in your <Code>ssr.js</Code> file. This should include the route definitions and current location.
+        When <A href="/server-side-rendering">server-side rendering</A> is enabled, you may pass an options object to
+        the Ziggy plugin in your <Code>ssr.js</Code> file. This should include the route definitions and current
+        location.
       </P>
       <CodeBlock
         language="js"
@@ -103,13 +104,13 @@ export default function () {
       />
       <H2>Customizing the Page URL</H2>
       <P>
-        The <A href="/the-protocol#the-page-object">page object</A> includes a <Code>url</Code> that represents the current page's URL.
-        By default, the Laravel adapter resolves this using the <Code>fullUrl()</Code> method on the <Code>Request</Code> instance, but
-        strips the scheme and host so the result is a relative URL.
+        The <A href="/the-protocol#the-page-object">page object</A> includes a <Code>url</Code> that represents the
+        current page's URL. By default, the Laravel adapter resolves this using the <Code>fullUrl()</Code> method on the{' '}
+        <Code>Request</Code> instance, but strips the scheme and host so the result is a relative URL.
       </P>
       <P>
-        If you need to customize how the URL is resolved, you may provide a resolver within the <Code>urlResolver</Code> method of the
-        Inertia <Code>HandleInertiaRequests</Code> middleware.
+        If you need to customize how the URL is resolved, you may provide a resolver within the <Code>urlResolver</Code>{' '}
+        method of the Inertia <Code>HandleInertiaRequests</Code> middleware.
       </P>
       <CodeBlock
         language="php"
@@ -123,8 +124,7 @@ export default function () {
                       };
                   }
               }
-            `
-        }
+            `}
       />
       <P>
         Alternatively, you may define the resolver using the <Code>Inertia::resolveUrlUsing()</Code> method.

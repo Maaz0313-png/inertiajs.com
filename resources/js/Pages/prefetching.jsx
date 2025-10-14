@@ -100,8 +100,8 @@ export default function () {
         ]}
       />
       <P>
-        Instead of prefetching on hover, you can also start prefetching on <Code>mousedown</Code> by passing the <Code>click</Code> value to the{' '}
-        <Code>prefetch</Code> prop.
+        Instead of prefetching on hover, you can also start prefetching on <Code>mousedown</Code> by passing the{' '}
+        <Code>click</Code> value to the <Code>prefetch</Code> prop.
       </P>
       <TabbedCode
         examples={[
@@ -202,8 +202,8 @@ export default function () {
       />
       <H2>Programmatic prefetching</H2>
       <P>
-        You can prefetch data programmatically using <Code>router.prefetch</Code>. This method's signature is identical to{' '}
-        <Code>router.visit</Code> with the exception of a third argument that allows you to specify prefetch options.
+        You can prefetch data programmatically using <Code>router.prefetch</Code>. This method's signature is identical
+        to <Code>router.visit</Code> with the exception of a third argument that allows you to specify prefetch options.
       </P>
       <P>
         When the <Code>cacheFor</Code> option is not specified, it defaults to 30 seconds.
@@ -231,8 +231,8 @@ export default function () {
 
       <P>
         Inertia also provides a <Code>usePrefetch</Code> hook that allows you to track the prefetch state for the
-        current page. It returns information about whether the page is currently prefetching, has been prefetched,
-        when it was last updated, and a <Code>flush</Code> method that flushes the cache for the current page only.
+        current page. It returns information about whether the page is currently prefetching, has been prefetched, when
+        it was last updated, and a <Code>flush</Code> method that flushes the cache for the current page only.
       </P>
 
       <TabbedCode
@@ -267,7 +267,8 @@ export default function () {
         ]}
       />
       <P>
-        You can also pass visit options when you need to differentiate between different request configurations for the same URL.
+        You can also pass visit options when you need to differentiate between different request configurations for the
+        same URL.
       </P>
       <TabbedCode
         examples={[
@@ -308,7 +309,8 @@ export default function () {
       />
       <H2>Cache tags</H2>
       <P>
-        Cache tags allow you to group related prefetched data and invalidate all cached data with that tag when specific events occur.
+        Cache tags allow you to group related prefetched data and invalidate all cached data with that tag when specific
+        events occur.
       </P>
       <P>
         To tag cached data, pass a <Code>cacheTags</Code> prop to your <Code>Link</Code> component.
@@ -352,7 +354,8 @@ export default function () {
         ]}
       />
       <P>
-        When prefetching programmatically, pass <Code>cacheTags</Code> in the third argument to <Code>router.prefetch</Code>.
+        When prefetching programmatically, pass <Code>cacheTags</Code> in the third argument to{' '}
+        <Code>router.prefetch</Code>.
       </P>
       <TabbedCode
         examples={[
@@ -368,8 +371,8 @@ export default function () {
       />
       <H2>Cache invalidation</H2>
       <P>
-        You can manually flush the prefetch cache by calling <Code>router.flushAll</Code> to remove all cached data,
-        or <Code>router.flush</Code> to remove cache for a specific page.
+        You can manually flush the prefetch cache by calling <Code>router.flushAll</Code> to remove all cached data, or{' '}
+        <Code>router.flush</Code> to remove cache for a specific page.
       </P>
       <TabbedCode
         examples={[
@@ -505,7 +508,8 @@ export default function () {
         ]}
       />
       <P>
-        When using the <Code>useForm</Code> helper, you can include <Code>invalidateCacheTags</Code> in the visit options.
+        When using the <Code>useForm</Code> helper, you can include <Code>invalidateCacheTags</Code> in the visit
+        options.
       </P>
       <TabbedCode
         examples={[
@@ -567,7 +571,8 @@ export default function () {
         ]}
       />
       <P>
-        You can also invalidate cache tags with programmatic visits by including <Code>invalidateCacheTags</Code> in the options.
+        You can also invalidate cache tags with programmatic visits by including <Code>invalidateCacheTags</Code> in the
+        options.
       </P>
       <TabbedCode
         examples={[
@@ -637,8 +642,8 @@ export default function () {
         merged into the page so the user has the most recent data.
       </P>
       <P>
-        If a request is made after the second value, the cache is considered expired, and the page and data is fetched from the
-        sever as a regular request.
+        If a request is made after the second value, the cache is considered expired, and the page and data is fetched
+        from the sever as a regular request.
       </P>
     </>
   )

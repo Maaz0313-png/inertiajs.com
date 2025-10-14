@@ -61,7 +61,8 @@ export default function () {
                   }
               }
             `,
-            description: 'Within Laravel applications, the Event/Show page would typically correspond to the file located at resources/js/Pages/Event/Show.(js|vue|svelte).',
+            description:
+              'Within Laravel applications, the Event/Show page would typically correspond to the file located at resources/js/Pages/Event/Show.(js|vue|svelte).',
           },
         ]}
       />
@@ -71,8 +72,9 @@ export default function () {
       </Notice>
       <H2>Properties</H2>
       <P>
-        To pass data from the server to your page components, you can use properties. You can pass various types of values as
-        props, including primitive types, arrays, objects, and several Laravel-specific types that are automatically resolved:
+        To pass data from the server to your page components, you can use properties. You can pass various types of
+        values as props, including primitive types, arrays, objects, and several Laravel-specific types that are
+        automatically resolved:
       </P>
       <TabbedCode
         examples={[
@@ -110,19 +112,21 @@ export default function () {
         ]}
       />
       <P>
-        Arrayable objects like Eloquent models and collections are automatically converted using their <Code>toArray()</Code> method.
-        Responsable objects like API resources and JSON responses are resolved through their <Code>toResponse()</Code> method.
+        Arrayable objects like Eloquent models and collections are automatically converted using their{' '}
+        <Code>toArray()</Code> method. Responsable objects like API resources and JSON responses are resolved through
+        their <Code>toResponse()</Code> method.
       </P>
       <H2>ProvidesInertiaProperty interface</H2>
       <P>
-        When passing props to your components, you may want to create custom classes that can transform themselves into the
-        appropriate data format. While Laravel's <Code>Arrayable</Code> interface simply converts objects to arrays, Inertia
-        offers the more powerful <Code>ProvidesInertiaProperty</Code> interface for context-aware transformations.
+        When passing props to your components, you may want to create custom classes that can transform themselves into
+        the appropriate data format. While Laravel's <Code>Arrayable</Code> interface simply converts objects to arrays,
+        Inertia offers the more powerful <Code>ProvidesInertiaProperty</Code> interface for context-aware
+        transformations.
       </P>
       <P>
-        This interface requires a <Code>toInertiaProperty</Code> method that receives a <Code>PropertyContext</Code> object
-        containing the property key (<Code>$context-&gt;key</Code>), all props for the page (<Code>$context-&gt;props</Code>), and the
-        request instance (<Code>$context-&gt;request</Code>).
+        This interface requires a <Code>toInertiaProperty</Code> method that receives a <Code>PropertyContext</Code>{' '}
+        object containing the property key (<Code>$context-&gt;key</Code>), all props for the page (
+        <Code>$context-&gt;props</Code>), and the request instance (<Code>$context-&gt;request</Code>).
       </P>
       <TabbedCode
         examples={[
@@ -148,9 +152,7 @@ export default function () {
           },
         ]}
       />
-      <P>
-        Once defined, you can use this class directly as a prop value.
-      </P>
+      <P>Once defined, you can use this class directly as a prop value.</P>
       <TabbedCode
         examples={[
           {
@@ -166,8 +168,8 @@ export default function () {
         ]}
       />
       <P>
-        The <Code>PropertyContext</Code> gives you access to the property key, which enables powerful patterns like merging
-        with shared data.
+        The <Code>PropertyContext</Code> gives you access to the property key, which enables powerful patterns like
+        merging with shared data.
       </P>
       <TabbedCode
         examples={[
@@ -211,8 +213,8 @@ export default function () {
       </P>
       <P>
         This interface requires a <Code>toInertiaProperties</Code> method that returns an array of key-value pairs. The
-        method receives a <Code>RenderContext</Code> object containing the component name (<Code>$context-&gt;component</Code>)
-        and request instance (<Code>$context-&gt;request</Code>).
+        method receives a <Code>RenderContext</Code> object containing the component name (
+        <Code>$context-&gt;component</Code>) and request instance (<Code>$context-&gt;request</Code>).
       </P>
       <TabbedCode
         examples={[
@@ -264,9 +266,7 @@ export default function () {
           },
         ]}
       />
-      <P>
-        You can also combine multiple prop classes with other props in an array:
-      </P>
+      <P>You can also combine multiple prop classes with other props in an array:</P>
       <TabbedCode
         examples={[
           {
@@ -346,8 +346,8 @@ export default function () {
       </P>
       <P>
         For example, <A href="https://developer.mozilla.org/en-US/docs/Web/API/History/pushState">Firefox</A> has a size
-        limit of 16 MiB and throws a <Code>NS_ERROR_ILLEGAL_VALUE</Code> error if you exceed this limit.
-        Typically, this is much more data than you'll ever practically need when building applications.
+        limit of 16 MiB and throws a <Code>NS_ERROR_ILLEGAL_VALUE</Code> error if you exceed this limit. Typically, this
+        is much more data than you'll ever practically need when building applications.
       </P>
     </>
   )

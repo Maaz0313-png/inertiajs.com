@@ -452,9 +452,9 @@ export default function () {
       </P>
       <H2>Active states</H2>
       <P>
-        It's common to set an active state for navigation links based on the current page. This can be
-        accomplished when using Inertia by inspecting the <Code>page</Code> object and doing string comparisons against
-        the <Code>page.url</Code> and <Code>page.component</Code> properties.
+        It's common to set an active state for navigation links based on the current page. This can be accomplished when
+        using Inertia by inspecting the <Code>page</Code> object and doing string comparisons against the{' '}
+        <Code>page.url</Code> and <Code>page.component</Code> properties.
       </P>
       <TabbedCode
         examples={[

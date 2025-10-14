@@ -11,7 +11,7 @@ const Nav = ({ className }) => {
 
   return (
     <nav className={className}>
-      <div className="-mx-6 mt-4 mb-6 flex justify-center border-b pb-4 md:hidden">
+      <div className="-mx-6 mb-6 mt-4 flex justify-center border-b pb-4 md:hidden">
         <a className="mr-5 flex items-center text-gray-500 hover:text-gray-700" href="https://github.com/inertiajs">
           <svg className="h-5 w-5 fill-current" viewBox="0 0 20 20">
             <title>Inertia.js on GitHub</title>
@@ -51,7 +51,7 @@ const Nav = ({ className }) => {
           </Link>
         </li>
       </ul>
-      <div className="mt-8 mb-3 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">Installation</div>
+      <div className="mb-3 mt-8 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">Installation</div>
       <ul>
         <li className="md:pr-3">
           <Link href="/server-side-setup" className={linkClass('/server-side-setup')}>
@@ -64,7 +64,7 @@ const Nav = ({ className }) => {
           </Link>
         </li>
       </ul>
-      <div className="mt-8 mb-3 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">Core concepts</div>
+      <div className="mb-3 mt-8 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">Core concepts</div>
       <ul>
         <li className="md:pr-3">
           <Link href="/who-is-it-for" className={linkClass('/who-is-it-for')}>
@@ -82,7 +82,7 @@ const Nav = ({ className }) => {
           </Link>
         </li>
       </ul>
-      <div className="mt-8 mb-3 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">The basics</div>
+      <div className="mb-3 mt-8 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">The basics</div>
       <ul>
         <li className="md:pr-3">
           <Link href="/pages" className={linkClass('/pages')}>
@@ -135,7 +135,7 @@ const Nav = ({ className }) => {
           </Link>
         </li>
       </ul>
-      <div className="mt-8 mb-3 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">
+      <div className="mb-3 mt-8 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">
         Data &amp; Props
       </div>
       <ul>
@@ -185,7 +185,7 @@ const Nav = ({ className }) => {
           </Link>
         </li>
       </ul>
-      <div className="mt-8 mb-3 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">Security</div>
+      <div className="mb-3 mt-8 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">Security</div>
       <ul>
         <li className="md:pr-3">
           <Link href="/authentication" className={linkClass('/authentication')}>
@@ -208,7 +208,7 @@ const Nav = ({ className }) => {
           </Link>
         </li>
       </ul>
-      <div className="mt-8 mb-3 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">Advanced</div>
+      <div className="mb-3 mt-8 text-xs font-bold uppercase tracking-widest text-gray-500 md:mt-12">Advanced</div>
       <ul>
         <li className="md:pr-3">
           <Link href="/asset-versioning" className={linkClass('/asset-versioning')}>

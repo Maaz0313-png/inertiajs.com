@@ -694,8 +694,8 @@ export default function () {
       </Notice>
       <H3 id="prop-helpers">Prop helpers</H3>
       <P>
-        Inertia provides three helper methods for updating page props without making server requests. These
-        methods are shortcuts to <Code>router.replace()</Code> and automatically set <Code>preserveScroll</Code> and{' '}
+        Inertia provides three helper methods for updating page props without making server requests. These methods are
+        shortcuts to <Code>router.replace()</Code> and automatically set <Code>preserveScroll</Code> and{' '}
         <Code>preserveState</Code> to <Code>true</Code>.
       </P>
       <TabbedCode

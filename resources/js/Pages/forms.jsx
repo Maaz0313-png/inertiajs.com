@@ -19,13 +19,13 @@ export default function () {
     <>
       <H1>Forms</H1>
       <P>
-        Inertia provides two primary ways to build forms: the <Code>&lt;Form&gt;</Code> component and the{' '}
+        Inertia provides two primary ways to build forms: the <Code>{'<Form>'}</Code> component and the{' '}
         <Code>useForm</Code> helper. Both integrate with your server-side framework's validation and handle form
         submissions without full page reloads.
       </P>
       <H2>Form component</H2>
       <P>
-        Inertia provides a <Code>&lt;Form&gt;</Code> component that behaves much like a classic HTML form, but uses
+        Inertia provides a <Code>{'<Form>'}</Code> component that behaves much like a classic HTML form, but uses
         Inertia under the hood to avoid full page reloads. This is the simplest way to get started with forms in
         Inertia.
       </P>
@@ -97,9 +97,7 @@ export default function () {
         </React>
         and the <Code>Form</Code> component will handle the data submission for you.
       </P>
-      <P>
-        The component also supports nested data structures, file uploads, and dotted key notation.
-      </P>
+      <P>The component also supports nested data structures, file uploads, and dotted key notation.</P>
       <TabbedCode
         examples={[
           {
@@ -261,8 +259,8 @@ export default function () {
       </P>
       <H3>Slot props</H3>
       <P>
-        The <Code>&lt;Form&gt;</Code> component exposes reactive state and helper methods through its default slot,
-        giving you access to form processing state, errors, and utility functions.
+        The <Code>{'<Form>'}</Code> component exposes reactive state and helper methods through its default slot, giving
+        you access to form processing state, errors, and utility functions.
       </P>
       <TabbedCode
         examples={[
@@ -480,7 +478,7 @@ export default function () {
       />
       <H3>Props and options</H3>
       <P>
-        In addition to <Code>action</Code> and <Code>method</Code>, the <Code>&lt;Form&gt;</Code> component accepts
+        In addition to <Code>action</Code> and <Code>method</Code>, the <Code>{'<Form>'}</Code> component accepts
         several props. Many of them are identical to the options available in Inertia's{' '}
         <A href="/manual-visits">visit options</A>.
       </P>
@@ -626,7 +624,7 @@ export default function () {
       />
       <H3>Events</H3>
       <P>
-        The <Code>&lt;Form&gt;</Code> component emits all the standard visit <A href="/events">events</A> for form
+        The <Code>{'<Form>'}</Code> component emits all the standard visit <A href="/events">events</A> for form
         submissions.
       </P>
       <TabbedCode
@@ -889,7 +887,7 @@ export default function () {
       />
       <H3>Dotted key notation</H3>
       <P>
-        The <Code>&lt;Form&gt;</Code> component supports dotted key notation for creating nested objects from flat input
+        The <Code>{'<Form>'}</Code> component supports dotted key notation for creating nested objects from flat input
         names. This provides a convenient way to structure form data.
       </P>
       <TabbedCode
@@ -1100,7 +1098,7 @@ export default function () {
       </P>
       <H2>Form helper</H2>
       <P>
-        In addition to the <Code>&lt;Form&gt;</Code> component, Inertia also provides a <Code>useForm</Code> helper for
+        In addition to the <Code>{'<Form>'}</Code> component, Inertia also provides a <Code>useForm</Code> helper for
         when you need programmatic control over your form's data and submission behavior.
       </P>
       <TabbedCode
@@ -1924,13 +1922,13 @@ export default function () {
         ]}
       />
       <P>
-        This redirect-based approach works with all form submission methods: the <Code>&lt;Form&gt;</Code> component,
-        {' '}<Code>useForm</Code> helper, and manual router submissions. It makes handling Inertia forms feel very similar to
+        This redirect-based approach works with all form submission methods: the <Code>{'<Form>'}</Code> component,{' '}
+        <Code>useForm</Code> helper, and manual router submissions. It makes handling Inertia forms feel very similar to
         classic server-side form submissions.
       </P>
       <H2>Server-side validation</H2>
       <P>
-        Both the <Code>&lt;Form&gt;</Code> component and <Code>useForm</Code> helper automatically handle server-side
+        Both the <Code>{'<Form>'}</Code> component and <Code>useForm</Code> helper automatically handle server-side
         validation errors. When your server returns validation errors, they're automatically available in the{' '}
         <Code>errors</Code> object without any additional configuration.
       </P>
@@ -1946,7 +1944,7 @@ export default function () {
       <H2>Manual form submissions</H2>
       <P>
         It's also possible to submit forms manually using Inertia's <Code>router</Code> methods directly, without using
-        the <Code>&lt;Form&gt;</Code> component or <Code>useForm</Code> helper:
+        the <Code>{'<Form>'}</Code> component or <Code>useForm</Code> helper:
       </P>
       <TabbedCode
         examples={[
@@ -2094,8 +2092,8 @@ export default function () {
       <H2>File uploads</H2>
       <P>
         When making requests or form submissions that include files, Inertia will automatically convert the request data
-        into a <Code>FormData</Code> object. This works with the <Code>&lt;Form&gt;</Code> component,{' '}
-        <Code>useForm</Code> helper, and manual router submissions.
+        into a <Code>FormData</Code> object. This works with the <Code>{'<Form>'}</Code> component, <Code>useForm</Code>{' '}
+        helper, and manual router submissions.
       </P>
       <P>
         For more information on file uploads, including progress tracking, see the{' '}
