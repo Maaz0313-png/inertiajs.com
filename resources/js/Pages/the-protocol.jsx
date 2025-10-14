@@ -182,6 +182,18 @@ export default function () {
           appended or prepended when using <A href="/infinite-scroll">Infinite scroll</A>.
         </Li>
       </Ol>
+      <P>
+        The following headers are used for <A href="/forms#precognition">precognitive form validation</A>.
+      </P>
+      <Ol>
+        <Li>
+          <Strong>Precognition:</Strong> Set to <Code>true</Code> to indicate this is a precognitive validation request.
+        </Li>
+        <Li>
+          <Strong>Precognition-Validate-Only:</Strong> Comma-separated list of field names to validate during{' '}
+          precognition requests.
+        </Li>
+      </Ol>
       <H2>Response headers</H2>
       <P>
         The following headers should be sent by your server-side adapter in Inertia responses. If you're using an
@@ -517,6 +529,19 @@ export default function () {
           <Strong>409 Conflict:</Strong> Returned when there's an asset version mismatch or for external redirects. For
           asset mismatches, this prompts a full page reload. For external redirects, the response includes an{' '}
           <Code>X-Inertia-Location</Code> header and triggers a <Code>window.location</Code> redirect client-side.
+        </Li>
+      </Ol>
+      <P>
+        The following status codes are used for <A href="/forms#precognition">precognitive form validation</A>.
+      </P>
+      <Ol>
+        <Li>
+          <Strong>204 No Content:</Strong> Used for successful precognition validation requests when no validation
+          errors are found.
+        </Li>
+        <Li>
+          <Strong>422 Unprocessable Entity:</Strong> Used for precognition validation requests when validation errors
+          are found. The response body should contain the validation errors.
         </Li>
       </Ol>
     </>
