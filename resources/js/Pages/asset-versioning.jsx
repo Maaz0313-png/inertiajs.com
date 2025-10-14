@@ -74,13 +74,15 @@ export default function () {
       </P>
       <P>
         With Laravel's Vite integration, asset versioning is done automatically. If you're using Laravel Mix, you can do{' '}
-        this automatically by enabling <A href="https://laravel.com/docs/mix#versioning-and-cache-busting">versioning</A> in your{' '}
+        this automatically by enabling{' '}
+        <A href="https://laravel.com/docs/mix#versioning-and-cache-busting">versioning</A> in your{' '}
         <Code>webpack.mix.js</Code> file.
       </P>
       <H2>Manual refreshing</H2>
       <P>
-        If you want to take asset refreshing into your control, you can return a fixed value from the <Code>version</Code> method in the{' '}
-        <Code>HandleInertiaRequests</Code> middleware. This disables Inertia's automatic asset versioning.
+        If you want to take asset refreshing into your control, you can return a fixed value from the{' '}
+        <Code>version</Code> method in the <Code>HandleInertiaRequests</Code> middleware. This disables Inertia's
+        automatic asset versioning.
       </P>
       <P>
         For example, if you want to notify users when a new version of your frontend is available, you can still expose{' '}
@@ -106,7 +108,8 @@ export default function () {
       `}
       />
       <P>
-        On the frontend, you can watch the <Code>version</Code> property and show a notification when a new version is detected.
+        On the frontend, you can watch the <Code>version</Code> property and show a notification when a new version is
+        detected.
       </P>
     </>
   )

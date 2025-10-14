@@ -40,7 +40,7 @@ const TabbedCode = ({ className, examples, height }) => {
               key={index}
               type="button"
               onClick={() => setCodeTabs({ ...codeTabs, [tabType]: example.name })}
-              className="focus:outline-none mr-1 rounded-t px-3 pt-3 pb-2 text-sm font-medium text-gray-500 hover:text-gray-200 sm:px-6"
+              className="focus:outline-none mr-1 rounded-t px-3 pb-2 pt-3 text-sm font-medium text-gray-500 hover:text-gray-200 sm:px-6"
               style={index === activeTab ? { color: 'white', background: '#202e59' } : {}}
             >
               {example.name}

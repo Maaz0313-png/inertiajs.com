@@ -67,8 +67,8 @@ export default function () {
       />
       <H2>Programmatic access</H2>
       <P>
-        When you need to control the progress indicator outside of Inertia requests, for example, when making requests with
-        Axios or other libraries, you can use Inertia's progress methods directly.
+        When you need to control the progress indicator outside of Inertia requests, for example, when making requests
+        with Axios or other libraries, you can use Inertia's progress methods directly.
       </P>
       <TabbedCode
         examples={[
@@ -129,13 +129,14 @@ export default function () {
         ]}
       />
       <P>
-        The <Code>hide()</Code> and <Code>reveal()</Code> methods work together to prevent conflicts when separate
-        parts of your code need to control progress visibility. Each <Code>hide()</Code> call increments an internal counter,
+        The <Code>hide()</Code> and <Code>reveal()</Code> methods work together to prevent conflicts when separate parts
+        of your code need to control progress visibility. Each <Code>hide()</Code> call increments an internal counter,
         while <Code>reveal()</Code> decrements it. The progress bar only appears when this counter reaches zero.
       </P>
       <P>
         However, <Code>reveal()</Code> accepts an optional <Code>force</Code> parameter that bypasses this counter.
-        Inertia uses this pattern internally to hide progress during prefetching while ensuring it appears for actual navigation.
+        Inertia uses this pattern internally to hide progress during prefetching while ensuring it appears for actual
+        navigation.
       </P>
       <CodeBlock
         language="js"
@@ -150,8 +151,8 @@ export default function () {
         `}
       />
       <Notice>
-        If you've disabled the progress indicator with <Code>progress: false</Code> in <Code>createInertiaApp()</Code>, these programmatic methods will
-        not work.
+        If you've disabled the progress indicator with <Code>progress: false</Code> in <Code>createInertiaApp()</Code>,
+        these programmatic methods will not work.
       </Notice>
       <H2>Custom</H2>
       <P>

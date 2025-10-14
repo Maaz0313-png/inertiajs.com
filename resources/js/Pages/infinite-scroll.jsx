@@ -34,9 +34,9 @@ export default function () {
 
       <H2>Server-side</H2>
       <P>
-        To configure your paginated data for infinite scrolling, you should use the <Code>Inertia::scroll()</Code> method
-        when returning your response. This method automatically configures the proper merge behavior and normalizes
-        pagination metadata for the frontend component.
+        To configure your paginated data for infinite scrolling, you should use the <Code>Inertia::scroll()</Code>{' '}
+        method when returning your response. This method automatically configures the proper merge behavior and
+        normalizes pagination metadata for the frontend component.
       </P>
       <CodeBlock
         language="php"
@@ -380,8 +380,8 @@ export default function () {
       </P>
       <H2>Reverse mode</H2>
       <P>
-        For chat applications, timelines, or interfaces where content is sorted descendingly (newest items at the bottom), you
-        can enable reverse mode. This configures the component to load older content when scrolling upward.
+        For chat applications, timelines, or interfaces where content is sorted descendingly (newest items at the
+        bottom), you can enable reverse mode. This configures the component to load older content when scrolling upward.
       </P>
       <TabbedCode
         examples={[
@@ -729,8 +729,8 @@ export default function () {
       </Ul>
       <H2>Custom element</H2>
       <P>
-        The <Code>InfiniteScroll</Code> component renders as a <Code>{'<div>'}</Code> element. You may
-        customize this to use any HTML element using the <Code>as</Code> prop.
+        The <Code>InfiniteScroll</Code> component renders as a <Code>{'<div>'}</Code> element. You may customize this to
+        use any HTML element using the <Code>as</Code> prop.
       </P>
       <TabbedCode
         examples={[
@@ -842,9 +842,9 @@ export default function () {
         ]}
       />
       <P>
-        In this example, the component monitors the <Code>#table-body</Code> element and automatically
-        tags each <Code>{'<tr>'}</Code>{' '} with a page number as new content loads. This enables
-        proper URL updates based on which page's content is most visible in the viewport.
+        In this example, the component monitors the <Code>#table-body</Code> element and automatically tags each{' '}
+        <Code>{'<tr>'}</Code> with a page number as new content loads. This enables proper URL updates based on which
+        page's content is most visible in the viewport.
       </P>
       <P>
         You can also specify custom trigger elements for loading more content using CSS selectors. This prevents the

@@ -16,8 +16,8 @@ export default function () {
     <>
       <H1>History encryption</H1>
       <P>
-        Imagine a scenario where your user is authenticated, browses privileged information on your site, then logs
-        out. If they press the back button, they can still see the privileged information that is stored in the window's
+        Imagine a scenario where your user is authenticated, browses privileged information on your site, then logs out.
+        If they press the back button, they can still see the privileged information that is stored in the window's
         history state. This is a security risk. To prevent this, Inertia.js provides a history encryption feature.
       </P>
       <H2>How it works</H2>
@@ -47,8 +47,8 @@ export default function () {
         to <Code>true</Code>.
       </P>
       <P>
-        You are able to opt out of encryption on specific pages by calling the <Code>Inertia::encryptHistory()</Code> method before
-        returning the response.
+        You are able to opt out of encryption on specific pages by calling the <Code>Inertia::encryptHistory()</Code>{' '}
+        method before returning the response.
       </P>
       <TabbedCode
         examples={[
@@ -63,8 +63,8 @@ export default function () {
       />
       <H3>Per-request encryption</H3>
       <P>
-        To encrypt the history of an individual request, simply call the <Code>Inertia::encryptHistory()</Code> method before
-        returning the response.
+        To encrypt the history of an individual request, simply call the <Code>Inertia::encryptHistory()</Code> method
+        before returning the response.
       </P>
       <TabbedCode
         examples={[
@@ -100,7 +100,8 @@ export default function () {
       />
       <H2>Clearing history</H2>
       <P>
-        To clear the history state, you can call the <Code>Inertia::clearHistory()</Code> method before returning the response.
+        To clear the history state, you can call the <Code>Inertia::clearHistory()</Code> method before returning the
+        response.
       </P>
       <TabbedCode
         examples={[

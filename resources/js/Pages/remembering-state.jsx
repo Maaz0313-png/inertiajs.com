@@ -28,8 +28,8 @@ export default function () {
       <P>To mitigate this issue, you can tell Inertia which local component state to save in the browser history.</P>
       <H2>Saving local state</H2>
       <P>
-        To save local component state to the history state, use the <Code>useRemember</Code> feature to tell Inertia which
-        data it should remember.
+        To save local component state to the history state, use the <Code>useRemember</Code> feature to tell Inertia
+        which data it should remember.
       </P>
       <TabbedCode
         examples={[

@@ -21,9 +21,9 @@ export default function () {
       </P>
       <H2>Server side</H2>
       <P>
-        To defer a prop, you can use the <Code>Inertia::defer()</Code> method when returning your response. This method receives a
-        callback that returns the prop data. The callback will be executed in a separate request after the initial page
-        render.
+        To defer a prop, you can use the <Code>Inertia::defer()</Code> method when returning your response. This method
+        receives a callback that returns the prop data. The callback will be executed in a separate request after the
+        initial page render.
       </P>
       <TabbedCode
         examples={[

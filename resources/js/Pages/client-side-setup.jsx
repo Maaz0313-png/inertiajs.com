@@ -22,10 +22,10 @@ export default function () {
       </P>
       <H2>Laravel starter kits</H2>
       <P>
-        Laravel's <A href="https://laravel.com/starter-kits">starter kits</A> provide
-        out-of-the-box scaffolding for new Inertia applications. These starter kits are the absolute fastest way to
-        start building a new Inertia project using Laravel and Vue or React. However, if you would like to manually
-        install Inertia into your application, please consult the documentation below.
+        Laravel's <A href="https://laravel.com/starter-kits">starter kits</A> provide out-of-the-box scaffolding for new
+        Inertia applications. These starter kits are the absolute fastest way to start building a new Inertia project
+        using Laravel and Vue or React. However, if you would like to manually install Inertia into your application,
+        please consult the documentation below.
       </P>
       <H2>Install dependencies</H2>
       <P>First, install the Inertia client-side adapter corresponding to your framework of choice.</P>
@@ -212,7 +212,8 @@ export default function () {
         `}
       />
       <P>
-        If you change the <Code>id</Code> of the root element, be sure to update it <A href="/server-side-setup#root-template">server-side</A> as well.
+        If you change the <Code>id</Code> of the root element, be sure to update it{' '}
+        <A href="/server-side-setup#root-template">server-side</A> as well.
       </P>
     </>
   )
