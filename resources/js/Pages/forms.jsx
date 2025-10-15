@@ -1546,8 +1546,8 @@ export default function () {
         ]}
       />
       <P>
-        The <Code>onBefore</Code> callback allows you to intercept validation requests before they're sent to
-        the server. Return <Code>false</Code> to prevent validation from occurring. This is useful for implementing
+        The <Code>onBefore</Code> callback allows you to intercept validation requests before they're sent to the
+        server. Return <Code>false</Code> to prevent validation from occurring. This is useful for implementing
         conditional validation logic or rate limiting.
       </P>
       <TabbedCode
