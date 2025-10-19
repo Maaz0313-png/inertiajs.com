@@ -106,6 +106,9 @@ export default function () {
         <Li>
           <A href="https://github.com/tbreuss/yii2-inertia">Yii2</A>
         </Li>
+          <Li>
+          <A href="https://github.com/hettiger/angular-inertiajs-driver">AngularJS</A>
+          </Li>
       </Ul>
       <P>
         If you have an adapter you'd like listed here, please send a{' '}
